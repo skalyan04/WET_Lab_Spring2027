@@ -1,0 +1,34 @@
+<html>
+<head>
+   <title>Text Formatting</title>
+</head>
+<body>
+   <marquee scrollamount=15
+   behavior="alternate" bgcolor="cyan"
+direction="left">
+      <h3> ICFAITECH BTECH </h3>
+   </marquee>
+
+   <h1 align="center"> My second page to
+be displayed...! </h1>
+   <h2>Paragraph</h2> <p>
+	Hi Friends! This is my first paragraph to be shown to you as 
+	part of demonstrating basic text tags.
+   </p>
+<h3>Other Basic Formattings</h3>
+   <b> Bold text </b> <br>
+   <i> Italic text </i> <br><br> <br>
+   <u> Underlined text </u>
+<h4> Big small strike etc</h4>
+   <s> Strikethrough text</s> <br>
+   The text is slightly <big> Bigger Than the </big>
+   normal text size. <br>
+   The text is slightly <small> smaller than the </small>
+   normal text size. <br>
+<h5> Super and sub script</h5>
+   The element oxygen <b>0</b><sub>2</sub> <br>
+   The formula <i> (a-b)</i><sup>2</sup> <b>
+   <h3> Font Tag</h3>
+      <font size="10" face="Georgia" color="blue">The Font size is 10 </font>
+</body>
+</html>
